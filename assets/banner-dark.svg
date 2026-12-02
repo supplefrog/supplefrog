@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="supplefrog — systems, graphics, frontend craft, and tooling">
+  <defs>
+    <linearGradient id="dk-sky" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#0b0e17"/>
+      <stop offset="48%" stop-color="#1c1429"/>
+      <stop offset="78%" stop-color="#54314e"/>
+      <stop offset="100%" stop-color="#9069a2"/>
+    </linearGradient>
+
+    <radialGradient id="dk-glow" cx="75%" cy="56%" r="48%">
+      <stop offset="0%" stop-color="#ea7fa9" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#9069a2" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0b0e17" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="dk-scrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b0e17" stop-opacity="0.45"/>
+      <stop offset="42%" stop-color="#0b0e17" stop-opacity="0.22"/>
+      <stop offset="68%" stop-color="#0b0e17" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="dk-sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff4c0"/>
+      <stop offset="44%" stop-color="#ea7fa9"/>
+      <stop offset="100%" stop-color="#9069a2"/>
+    </linearGradient>
+
+    <linearGradient id="dk-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#140f21"/>
+      <stop offset="100%" stop-color="#090c14"/>
+    </linearGradient>
+
+    <radialGradient id="dk-sun-reflect" cx="74.3%" cy="0%" r="36%">
+      <stop offset="0%" stop-color="#ea7fa9" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#9069a2" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#140f21" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="dk-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ea7fa9"/>
+      <stop offset="55%" stop-color="#c0cbff"/>
+      <stop offset="100%" stop-color="#36a5b0"/>
+    </linearGradient>
+
+    <linearGradient id="dk-horizon-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#36a5b0" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#36a5b0" stop-opacity="0.72"/>
+      <stop offset="76%" stop-color="#ea7fa9" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#36a5b0" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <clipPath id="dk-frame">
+      <rect x="0" y="0" width="1200" height="300" rx="14"/>
+    </clipPath>
+
+    <clipPath id="dk-ground-clip">
+      <rect x="0" y="214" width="1200" height="86"/>
+    </clipPath>
+
+    <mask id="dk-sun-mask">
+      <rect x="750" y="30" width="290" height="220" fill="#ffffff"/>
+      <rect x="750" y="138" width="290" height="4" fill="#000000"/>
+      <rect x="750" y="152" width="290" height="6" fill="#000000"/>
+      <rect x="750" y="168" width="290" height="8" fill="#000000"/>
+      <rect x="750" y="186" width="290" height="10" fill="#000000"/>
+      <rect x="750" y="205" width="290" height="14" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <g clip-path="url(#dk-frame)">
+    <!-- Sky & ambient dusk glow -->
+    <rect width="1200" height="300" fill="url(#dk-sky)"/>
+    <rect width="1200" height="230" fill="url(#dk-glow)"/>
+
+    <!-- Quiet starfield -->
+    <g fill="#c0cbff">
+      <circle cx="122" cy="42" r="1" opacity="0.45"/>
+      <circle cx="290" cy="58" r="1.2" opacity="0.35"/>
+      <circle cx="435" cy="34" r="1" opacity="0.5"/>
+      <circle cx="548" cy="78" r="1" opacity="0.3"/>
+      <circle cx="662" cy="46" r="1.3" opacity="0.45"/>
+      <circle cx="742" cy="84" r="1" opacity="0.35"/>
+      <circle cx="1055" cy="52" r="1.2" opacity="0.45"/>
+      <circle cx="1126" cy="92" r="1" opacity="0.35"/>
+      <circle cx="1158" cy="40" r="1.1" opacity="0.5"/>
+      <circle cx="998" cy="32" r="0.9" opacity="0.4"/>
+      <circle cx="812" cy="38" r="1" opacity="0.3"/>
+    </g>
+
+    <!-- Retrowave sliced sun -->
+    <circle cx="892" cy="146" r="98" fill="url(#dk-sun)" mask="url(#dk-sun-mask)" opacity="0.95"/>
+
+    <!-- Mountain ridge: low & calm on the left under text, sharper peaks framing the sun on the right -->
+    <polygon
+      points="0,214 140,204 290,210 440,198 565,208 665,188 765,208 840,194 950,207 1042,174 1138,197 1200,185 1200,214"
+      fill="#261736" opacity="0.72"/>
+    <polygon
+      points="0,214 110,208 260,212 405,204 520,212 640,197 735,212 865,201 985,211 1085,187 1170,205 1200,199 1200,214"
+      fill="#140f21"/>
+
+    <!-- Horizon ground plane, soft sun reflection & perspective grid -->
+    <rect x="0" y="214" width="1200" height="86" fill="url(#dk-floor)"/>
+    <rect x="0" y="214" width="1200" height="86" fill="url(#dk-sun-reflect)"/>
+    <g clip-path="url(#dk-ground-clip)">
+      <g stroke="#36a5b0" stroke-width="1">
+        <line x1="0" y1="219" x2="1200" y2="219" opacity="0.22"/>
+        <line x1="0" y1="226" x2="1200" y2="226" opacity="0.26"/>
+        <line x1="0" y1="236" x2="1200" y2="236" opacity="0.30"/>
+        <line x1="0" y1="249" x2="1200" y2="249" opacity="0.35"/>
+        <line x1="0" y1="265" x2="1200" y2="265" opacity="0.40"/>
+        <line x1="0" y1="286" x2="1200" y2="286" opacity="0.45"/>
+      </g>
+      <g stroke="#36a5b0" stroke-width="1" opacity="0.34">
+        <line x1="892" y1="214" x2="-420" y2="300"/>
+        <line x1="892" y1="214" x2="-180" y2="300"/>
+        <line x1="892" y1="214" x2="40" y2="300"/>
+        <line x1="892" y1="214" x2="240" y2="300"/>
+        <line x1="892" y1="214" x2="420" y2="300"/>
+        <line x1="892" y1="214" x2="580" y2="300"/>
+        <line x1="892" y1="214" x2="720" y2="300"/>
+        <line x1="892" y1="214" x2="835" y2="300"/>
+        <line x1="892" y1="214" x2="949" y2="300"/>
+        <line x1="892" y1="214" x2="1064" y2="300"/>
+        <line x1="892" y1="214" x2="1204" y2="300"/>
+        <line x1="892" y1="214" x2="1364" y2="300"/>
+        <line x1="892" y1="214" x2="1564" y2="300"/>
+      </g>
+      <g stroke="#c0cbff" stroke-width="1" opacity="0.16">
+        <line x1="892" y1="214" x2="780" y2="300"/>
+        <line x1="892" y1="214" x2="892" y2="300"/>
+        <line x1="892" y1="214" x2="1004" y2="300"/>
+      </g>
+    </g>
+
+    <line x1="0" y1="214" x2="1200" y2="214" stroke="url(#dk-horizon-line)" stroke-width="1.5"/>
+
+    <!-- Seamless feathered readability fade (no vertical seam) -->
+    <rect x="0" y="0" width="900" height="300" fill="url(#dk-scrim)"/>
+
+    <!-- Typography lockup -->
+    <text x="68" y="74"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="12" font-weight="600" letter-spacing="2.4" fill="#36a5b0">
+      PIXEL 7 // VULKAN // WEB // LINUX
+    </text>
+
+    <text x="66" y="136"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="56" font-weight="700" letter-spacing="-1.6" fill="#f4eef9">
+      supplefrog
+    </text>
+
+    <rect x="68" y="155" width="56" height="3" rx="1.5" fill="url(#dk-accent)"/>
+
+    <text x="68" y="187"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="19" font-weight="400" letter-spacing="0.2" fill="#c0cbff">
+      systems · graphics · frontend craft · tooling
+    </text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="13.5" fill="none" stroke="#c0cbff" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+</svg>
