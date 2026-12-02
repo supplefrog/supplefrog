@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" width="88" height="31" shape-rendering="crispEdges" role="img" aria-label="SUCKLESS OS">
+  <rect x="0" y="0" width="88" height="31" fill="#1f2433"/>
+  <rect x="0" y="0" width="88" height="1" fill="#647094"/>
+  <rect x="0" y="0" width="1" height="31" fill="#647094"/>
+  <rect x="0" y="30" width="88" height="1" fill="#0a0c12"/>
+  <rect x="87" y="0" width="1" height="31" fill="#0a0c12"/>
+  <rect x="2" y="2" width="16" height="27" fill="#c0cbff"/>
+  <rect x="6" y="7" width="8" height="17" fill="#1f2433"/>
+  <rect x="8" y="9" width="4" height="4" fill="#c0cbff"/>
+  <text x="53" y="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" font-weight="700" fill="#c0cbff" shape-rendering="auto">SUCKLESS</text>
+  <text x="53" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7" font-weight="600" fill="#eef1ff" shape-rendering="auto">SXWM / OS</text>
+</svg>

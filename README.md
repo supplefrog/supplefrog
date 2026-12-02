@@ -1,8 +1,16 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="supplefrog — systems, graphics, frontend craft, and tooling" src="./assets/banner-dark.svg" width="100%">
+  <img alt="SUPPLEFROG — systems, graphics, frontend craft, and tooling" src="./assets/banner-dark.svg" width="100%">
 </picture>
+
+<p align="center">
+  <img src="./assets/badges/vulkan.svg" width="88" height="31" alt="VULKAN // GPU">&nbsp;
+  <img src="./assets/badges/threejs.svg" width="88" height="31" alt="THREE.JS 3D">&nbsp;
+  <img src="./assets/badges/linux.svg" width="88" height="31" alt="SUCKLESS OS">&nbsp;
+  <img src="./assets/badges/nobloat.svg" width="88" height="31" alt="NO BLOAT">&nbsp;
+  <img src="./assets/badges/ataraxia.svg" width="88" height="31" alt="ΑΤΑΡΑΞΙΑ">
+</p>
 
 I like solving weird engineering problems and making tools I actually want to use — lately across Android Vulkan GPU wrappers, tactile WebGL/Web Audio UIs, offline-first apps, and AI developer runtimes.
 

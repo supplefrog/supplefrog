@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" width="88" height="31" shape-rendering="crispEdges" role="img" aria-label="NO BLOAT">
+  <rect x="0" y="0" width="88" height="31" fill="#d4d0c8"/>
+  <rect x="0" y="0" width="88" height="1" fill="#ffffff"/>
+  <rect x="0" y="0" width="1" height="31" fill="#ffffff"/>
+  <rect x="0" y="30" width="88" height="1" fill="#524f49"/>
+  <rect x="87" y="0" width="1" height="31" fill="#524f49"/>
+  <rect x="2" y="2" width="18" height="27" fill="#186b73"/>
+  <text x="11" y="19" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#ffffff" shape-rendering="auto">0x</text>
+  <text x="54" y="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" fill="#17171a" shape-rendering="auto">NO BLOAT</text>
+  <text x="54" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="6.8" font-weight="700" fill="#186b73" shape-rendering="auto">HAND-CODED</text>
+</svg>
