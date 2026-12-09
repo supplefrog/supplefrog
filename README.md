@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="SUPPLEFROG — systems, graphics, frontend craft, and tooling" src="./assets/banner-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.gif">
+  <img alt="SUPPLEFROG — systems, graphics, frontend craft, and tooling" src="./assets/banner-dark.png" width="100%">
 </picture>
 
 <p align="center">
