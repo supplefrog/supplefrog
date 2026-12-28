@@ -5,12 +5,13 @@
 </picture>
 
 <p align="center">
+  <img src="./assets/badges/threejs.svg" width="88" height="31" alt="THREE.JS 3D">&nbsp;
   <img src="./assets/badges/linux.svg" width="88" height="31" alt="SUCKLESS OS">&nbsp;
   <img src="./assets/badges/nobloat.svg" width="88" height="31" alt="NO BLOAT">&nbsp;
   <img src="./assets/badges/ataraxia.svg" width="88" height="31" alt="ΑΤΑΡΑΞΙΑ">
 </p>
 
-Building fast tools, AI agent workflows, and opinionated web interfaces: offline-first apps, cross-harness developer tooling, visual craft evaluations, and systems experiments.
+Building fast tools, AI agent workflows, and interactive web interfaces: offline-first apps, Three.js experiments, cross-harness developer tooling, and systems projects.
 
 ### Selected Work
 
@@ -18,7 +19,6 @@ Building fast tools, AI agent workflows, and opinionated web interfaces: offline
 | :--- | :--- | :--- |
 | **[notion-lite](https://github.com/supplefrog/notion-lite)** ([live demo](https://supplefrog.github.io/notion-lite/)) | `TypeScript` · `React 19` · `Hono` · `Cloudflare` | Fast offline-first mobile PWA with an IndexedDB write queue, custom Notion Markdown/block-diff compiler, and fail-closed Cloudflare Pages Functions API. |
 | **[agent-sync](https://github.com/supplefrog/agent-sync)** | `Python` · `PowerShell` · `MCP` | Cross-harness sync for skills, behavioral rules, and MCP configurations with automated test coverage and blind visual eval harnesses. |
-| **[which-ai](https://github.com/supplefrog/which-ai)** ([live](https://www.whichai.dev/)) | `HTML` · `CSS` · `Eval` | Frontend design and visual-taste benchmark comparing rendered outputs across briefs with source evidence and craft notes. |
 | **[learnharness-mcp](https://github.com/supplefrog/learnharness-mcp)** | `Node.js` · `MCP` · `QuickJS` · `FSRS` | Local stdio MCP server for interactive learning lessons with a sandboxed QuickJS WASM coding runner, FSRS scheduling, and self-contained card UIs. |
 | **[PixelBC](https://github.com/supplefrog/PixelBC)** | `C++` · `GLSL` · `Vulkan` · `Android` | Experimental stock-Mali Android Vulkan ICD wrapper decoding BC1-5/BC7 textures and recompressing eligible formats to ETC2, validated on Pixel 7. |
 | **[suckless-dot](https://github.com/supplefrog/suckless-dot)** | `C` · `Shell` · `Lua` | Personal Linux desktop environment (`sxwm`, Neovim, Yazi, setup scripts). |
