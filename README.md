@@ -26,7 +26,6 @@ Building fast tools, AI agent workflows, and interactive web interfaces: offline
 ### Open-Source Contributions
 
 - **Merged:** [`electricsheephq/lcm-x`](https://github.com/electricsheephq/lcm-x/pull/2506) (plugin unload lifecycle [#2506](https://github.com/electricsheephq/lcm-x/pull/2506)) · [`NousResearch/hermes-agent`](https://github.com/NousResearch/hermes-agent/pull/69684) (co-authored [#69684](https://github.com/NousResearch/hermes-agent/pull/69684), from [#48446](https://github.com/NousResearch/hermes-agent/pull/48446)) · [`uint23/sxwm`](https://github.com/uint23/sxwm/pull/67) ([#67](https://github.com/uint23/sxwm/pull/67)) · [`ChrisTitusTech/winutil`](https://github.com/ChrisTitusTech/winutil/pull/1013) ([#1013](https://github.com/ChrisTitusTech/winutil/pull/1013), [#875](https://github.com/ChrisTitusTech/winutil/pull/875))
-- **Active PRs:** [`amosblomqvist/learnharness`](https://github.com/amosblomqvist/learnharness/pull/141) (OS-backed token encryption [#141](https://github.com/amosblomqvist/learnharness/pull/141)) · [`NousResearch/hermes-agent`](https://github.com/NousResearch/hermes-agent/pull/112495) ([#112495](https://github.com/NousResearch/hermes-agent/pull/112495), [#109513](https://github.com/NousResearch/hermes-agent/pull/109513)) · [`t3dotgg/tstack`](https://github.com/t3dotgg/tstack/pull/31) ([#31](https://github.com/t3dotgg/tstack/pull/31))
 
 <br>
 
